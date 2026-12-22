@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --wood-dark: #3b2618;
+  --wood-mid: #5b3b24;
+  --wood-light: #7c5233;
+  --gold-edge: #e2b862;
+  --gold-deep: #9e6f28;
+  --parchment: #f4e6c7;
+  --parchment-dim: #e5d2ab;
+  --ink-dark: #311f12;
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-body);
+  background: #1e1a15;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Cozy carved wood & brass RPG panel styling */
+.rpg-panel {
+  background: linear-gradient(180deg, #624027 0%, #4b301d 100%);
+  border: 3px solid #2b1a0e;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 224, 154, 0.35),
+    inset 0 -2px 0 rgba(20, 10, 4, 0.5),
+    0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.rpg-gold-frame {
+  border: 3px solid #d5a84e;
+  box-shadow:
+    0 0 0 2px #2c1a0d,
+    inset 0 1px 0 rgba(255, 240, 195, 0.65),
+    0 10px 28px rgba(0, 0, 0, 0.6);
+}
+
+.rpg-parchment {
+  background: linear-gradient(180deg, #f8edd4 0%, #ead6ae 100%);
+  border: 2px solid #8c6332;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.55);
+  color: #362213;
+}
+
+.rpg-tile {
+  background: linear-gradient(180deg, #f9efda 0%, #ebd5ab 100%);
+  border: 2px solid #966a35;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.65),
+    0 2px 0 rgba(48, 28, 12, 0.45);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+}
+
+.rpg-tile:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
+
+.rpg-tile:active {
+  transform: translateY(1px);
+}
+
+.rpg-btn-green {
+  background: linear-gradient(180deg, #4db86a 0%, #2f8b49 100%);
+  border: 2px solid #194d27;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 3px 0 #163d20;
+}
+
+.rpg-btn-teal {
+  background: linear-gradient(180deg, #3ea7a1 0%, #267874 100%);
+  border: 2px solid #134442;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 3px 0 #0e3331;
+}
+
+.rpg-btn-red {
+  background: linear-gradient(180deg, #d85249 0%, #a52f28 100%);
+  border: 2px solid #591612;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 3px 0 #47110e;
+}
+
+.rpg-btn-gold {
+  background: linear-gradient(180deg, #edc25c 0%, #c88f2d 100%);
+  border: 2px solid #593910;
+  color: #2b1a09;
+  box-shadow: inset 0 2px 0 rgba(255, 245, 200, 0.6), 0 3px 0 #472d0b;
+}
+
+.rpg-btn-dark {
+  background: linear-gradient(180deg, #433224 0%, #2b1f15 100%);
+  border: 2px solid #d2a44b;
+  box-shadow:
+    0 0 0 2px #1c120b,
+    inset 0 1px 0 rgba(255, 232, 175, 0.28);
+}
+
+.rpg-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 999px;
+  background: #8a643f;
+  border: 2px solid #4a3019;
+  outline: none;
+}
+
+.rpg-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f3ca6b 0%, #c99232 100%);
+  border: 2px solid #3c2410;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.rpg-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #f3ca6b 0%, #c99232 100%);
+  border: 2px solid #3c2410;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.rpg-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.rpg-scroll::-webkit-scrollbar-track {
+  background: rgba(58, 36, 18, 0.16);
+  border-radius: 4px;
+}
+
+.rpg-scroll::-webkit-scrollbar-thumb {
+  background: #9f7541;
+  border-radius: 4px;
+  border: 1px solid #593b1a;
+}
+
+/* Custom pixel scrollbar & touch safety */
+.touch-none {
+  touch-action: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rpg-tile {
+    transition: none;
+  }
+}

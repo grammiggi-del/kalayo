@@ -1,0 +1,6 @@
+{
+  "name": "Eldergate Online",
+  "description": "A 2D pixel-art browser MMORPG featuring modular character creation for Warrior, Mage, and Archer, a massive explorable Tri-Tree Sanctuary town map, camera zoom controls, and full RPG menus and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
